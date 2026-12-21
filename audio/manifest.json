@@ -1,0 +1,1426 @@
+{
+ "title": "우리집 놀이방 업그레이드 사전 생성 음성 번들",
+ "engine": "edge-tts 7.3.1",
+ "voices": {
+  "ko-KR": "ko-KR-SunHiNeural",
+  "en-US": "en-US-AnaNeural"
+ },
+ "generatedAt": "2026-12-21T09:13:09+0900",
+ "counts": {
+  "prompts": 38,
+  "words5": 59,
+  "words67_sound": 20,
+  "words67_state": 24,
+  "oppositeWords": 60,
+  "total": 201
+ },
+ "clips": [
+  {
+   "file": "opp_01.mp3",
+   "kind": "opposite",
+   "text": "big. 크다. 코끼리는 크다.",
+   "bytes": 50924,
+   "duration": 6.28
+  },
+  {
+   "file": "opp_02.mp3",
+   "kind": "opposite",
+   "text": "small. 작다. 개미는 작다.",
+   "bytes": 48812,
+   "duration": 6.02
+  },
+  {
+   "file": "opp_03.mp3",
+   "kind": "opposite",
+   "text": "high. 높다. 산은 높다.",
+   "bytes": 48044,
+   "duration": 5.92
+  },
+  {
+   "file": "opp_04.mp3",
+   "kind": "opposite",
+   "text": "low. 낮다. 풀은 낮다.",
+   "bytes": 15596,
+   "duration": 1.87
+  },
+  {
+   "file": "opp_05.mp3",
+   "kind": "opposite",
+   "text": "many. 많다. 사과가 많다.",
+   "bytes": 48812,
+   "duration": 6.02
+  },
+  {
+   "file": "opp_06.mp3",
+   "kind": "opposite",
+   "text": "few. 적다. 사과가 적다.",
+   "bytes": 49004,
+   "duration": 6.04
+  },
+  {
+   "file": "opp_07.mp3",
+   "kind": "opposite",
+   "text": "long. 길다. 기린 목은 길다.",
+   "bytes": 52844,
+   "duration": 6.52
+  },
+  {
+   "file": "opp_08.mp3",
+   "kind": "opposite",
+   "text": "short. 짧다. 토끼 꼬리는 짧다.",
+   "bytes": 50924,
+   "duration": 6.28
+  },
+  {
+   "file": "opp_09.mp3",
+   "kind": "opposite",
+   "text": "thick. 굵다. 나무줄기는 굵다.",
+   "bytes": 51692,
+   "duration": 6.38
+  },
+  {
+   "file": "opp_10.mp3",
+   "kind": "opposite",
+   "text": "thin. 가늘다. 실은 가늘다.",
+   "bytes": 51692,
+   "duration": 6.38
+  },
+  {
+   "file": "opp_11.mp3",
+   "kind": "opposite",
+   "text": "heavy. 무겁다. 돌은 무겁다.",
+   "bytes": 15596,
+   "duration": 1.87
+  },
+  {
+   "file": "opp_12.mp3",
+   "kind": "opposite",
+   "text": "light. 가볍다. 깃털은 가볍다.",
+   "bytes": 51308,
+   "duration": 6.33
+  },
+  {
+   "file": "opp_13.mp3",
+   "kind": "opposite",
+   "text": "fast. 빠르다. 치타는 빠르다.",
+   "bytes": 50156,
+   "duration": 6.18
+  },
+  {
+   "file": "opp_14.mp3",
+   "kind": "opposite",
+   "text": "slow. 느리다. 거북이는 느리다.",
+   "bytes": 51692,
+   "duration": 6.38
+  },
+  {
+   "file": "opp_15.mp3",
+   "kind": "opposite",
+   "text": "hot. 뜨겁다. 불은 뜨겁다.",
+   "bytes": 48044,
+   "duration": 5.92
+  },
+  {
+   "file": "opp_16.mp3",
+   "kind": "opposite",
+   "text": "cold. 차갑다. 얼음은 차갑다.",
+   "bytes": 49964,
+   "duration": 6.16
+  },
+  {
+   "file": "opp_17.mp3",
+   "kind": "opposite",
+   "text": "bright. 밝다. 낮은 밝다.",
+   "bytes": 47468,
+   "duration": 5.85
+  },
+  {
+   "file": "opp_18.mp3",
+   "kind": "opposite",
+   "text": "dark. 어둡다. 밤은 어둡다.",
+   "bytes": 50156,
+   "duration": 6.18
+  },
+  {
+   "file": "opp_19.mp3",
+   "kind": "opposite",
+   "text": "open. 열다. 문을 열다.",
+   "bytes": 48620,
+   "duration": 5.99
+  },
+  {
+   "file": "opp_20.mp3",
+   "kind": "opposite",
+   "text": "close. 닫다. 문을 닫다.",
+   "bytes": 46700,
+   "duration": 5.75
+  },
+  {
+   "file": "opp_21.mp3",
+   "kind": "opposite",
+   "text": "laugh. 웃다. 기뻐서 웃다.",
+   "bytes": 47660,
+   "duration": 5.87
+  },
+  {
+   "file": "opp_22.mp3",
+   "kind": "opposite",
+   "text": "cry. 울다. 슬퍼서 울다.",
+   "bytes": 53036,
+   "duration": 6.54
+  },
+  {
+   "file": "opp_23.mp3",
+   "kind": "opposite",
+   "text": "sit. 앉다. 의자에 앉다.",
+   "bytes": 48236,
+   "duration": 5.94
+  },
+  {
+   "file": "opp_24.mp3",
+   "kind": "opposite",
+   "text": "stand. 서다. 다리로 서다.",
+   "bytes": 49772,
+   "duration": 6.14
+  },
+  {
+   "file": "opp_25.mp3",
+   "kind": "opposite",
+   "text": "sleep. 자다. 밤에 자다.",
+   "bytes": 48428,
+   "duration": 5.97
+  },
+  {
+   "file": "opp_26.mp3",
+   "kind": "opposite",
+   "text": "wake up. 일어나다. 아침에 일어나다.",
+   "bytes": 51692,
+   "duration": 6.38
+  },
+  {
+   "file": "opp_27.mp3",
+   "kind": "opposite",
+   "text": "turn on. 켜다. 불을 켜다.",
+   "bytes": 15596,
+   "duration": 1.87
+  },
+  {
+   "file": "opp_28.mp3",
+   "kind": "opposite",
+   "text": "turn off. 끄다. 불을 끄다.",
+   "bytes": 47276,
+   "duration": 5.82
+  },
+  {
+   "file": "opp_29.mp3",
+   "kind": "opposite",
+   "text": "put in. 넣다. 가방에 넣다.",
+   "bytes": 15596,
+   "duration": 1.87
+  },
+  {
+   "file": "opp_30.mp3",
+   "kind": "opposite",
+   "text": "take out. 빼다. 가방에서 빼다.",
+   "bytes": 52268,
+   "duration": 6.45
+  },
+  {
+   "file": "opp_31.mp3",
+   "kind": "opposite",
+   "text": "give. 주다. 친구에게 주다.",
+   "bytes": 49964,
+   "duration": 6.16
+  },
+  {
+   "file": "opp_32.mp3",
+   "kind": "opposite",
+   "text": "receive. 받다. 친구에게서 받다.",
+   "bytes": 49388,
+   "duration": 6.09
+  },
+  {
+   "file": "opp_33.mp3",
+   "kind": "opposite",
+   "text": "come. 오다. 집으로 오다.",
+   "bytes": 49196,
+   "duration": 6.06
+  },
+  {
+   "file": "opp_34.mp3",
+   "kind": "opposite",
+   "text": "go. 가다. 학교에 가다.",
+   "bytes": 49196,
+   "duration": 6.06
+  },
+  {
+   "file": "opp_35.mp3",
+   "kind": "opposite",
+   "text": "front. 앞. 앞을 보고 걷다.",
+   "bytes": 39404,
+   "duration": 4.84
+  },
+  {
+   "file": "opp_36.mp3",
+   "kind": "opposite",
+   "text": "back. 뒤. 뒤를 돌아보다.",
+   "bytes": 39596,
+   "duration": 4.86
+  },
+  {
+   "file": "opp_37.mp3",
+   "kind": "opposite",
+   "text": "up. 위. 새가 하늘 위에 있다.",
+   "bytes": 41132,
+   "duration": 5.06
+  },
+  {
+   "file": "opp_38.mp3",
+   "kind": "opposite",
+   "text": "down. 아래. 물고기가 물 아래에 있다.",
+   "bytes": 52460,
+   "duration": 6.47
+  },
+  {
+   "file": "opp_39.mp3",
+   "kind": "opposite",
+   "text": "inside. 안. 집 안에 있다.",
+   "bytes": 38444,
+   "duration": 4.72
+  },
+  {
+   "file": "opp_40.mp3",
+   "kind": "opposite",
+   "text": "outside. 밖. 집 밖에 나가다.",
+   "bytes": 39212,
+   "duration": 4.82
+  },
+  {
+   "file": "opp_41.mp3",
+   "kind": "opposite",
+   "text": "day. 낮. 낮에는 해가 떠요.",
+   "bytes": 40364,
+   "duration": 4.96
+  },
+  {
+   "file": "opp_42.mp3",
+   "kind": "opposite",
+   "text": "night. 밤. 밤에는 달이 떠요.",
+   "bytes": 41324,
+   "duration": 5.08
+  },
+  {
+   "file": "opp_43.mp3",
+   "kind": "opposite",
+   "text": "left. 왼쪽. 왼쪽을 봐요.",
+   "bytes": 46700,
+   "duration": 5.75
+  },
+  {
+   "file": "opp_44.mp3",
+   "kind": "opposite",
+   "text": "right. 오른쪽. 오른쪽을 봐요.",
+   "bytes": 48236,
+   "duration": 5.94
+  },
+  {
+   "file": "opp_45.mp3",
+   "kind": "opposite",
+   "text": "start. 시작. 놀이를 시작해요.",
+   "bytes": 48044,
+   "duration": 5.92
+  },
+  {
+   "file": "opp_46.mp3",
+   "kind": "opposite",
+   "text": "end. 끝. 놀이를 끝내요.",
+   "bytes": 38444,
+   "duration": 4.72
+  },
+  {
+   "file": "opp_47.mp3",
+   "kind": "opposite",
+   "text": "first. 처음. 처음에 손을 씻어요.",
+   "bytes": 50540,
+   "duration": 6.23
+  },
+  {
+   "file": "opp_48.mp3",
+   "kind": "opposite",
+   "text": "last. 마지막. 마지막에 인사해요.",
+   "bytes": 49388,
+   "duration": 6.09
+  },
+  {
+   "file": "opp_49.mp3",
+   "kind": "opposite",
+   "text": "fun. 재미있다. 놀이는 재미있다.",
+   "bytes": 51692,
+   "duration": 6.38
+  },
+  {
+   "file": "opp_50.mp3",
+   "kind": "opposite",
+   "text": "boring. 지루하다. 가만히 있으면 지루하다.",
+   "bytes": 56684,
+   "duration": 7.0
+  },
+  {
+   "file": "opp_51.mp3",
+   "kind": "opposite",
+   "text": "yummy. 맛있다. 사과는 맛있다.",
+   "bytes": 49388,
+   "duration": 6.09
+  },
+  {
+   "file": "opp_52.mp3",
+   "kind": "opposite",
+   "text": "yucky. 맛없다. 약은 맛없다.",
+   "bytes": 49580,
+   "duration": 6.11
+  },
+  {
+   "file": "opp_53.mp3",
+   "kind": "opposite",
+   "text": "new. 새것. 새것은 반짝반짝해요.",
+   "bytes": 52460,
+   "duration": 6.47
+  },
+  {
+   "file": "opp_54.mp3",
+   "kind": "opposite",
+   "text": "old. 헌것. 헌것은 낡았어요.",
+   "bytes": 49772,
+   "duration": 6.14
+  },
+  {
+   "file": "opp_55.mp3",
+   "kind": "opposite",
+   "text": "noisy. 시끄럽다. 드럼은 시끄럽다.",
+   "bytes": 50540,
+   "duration": 6.23
+  },
+  {
+   "file": "opp_56.mp3",
+   "kind": "opposite",
+   "text": "quiet. 조용하다. 도서관은 조용하다.",
+   "bytes": 54188,
+   "duration": 6.69
+  },
+  {
+   "file": "opp_57.mp3",
+   "kind": "opposite",
+   "text": "difficult. 어렵다. 퍼즐은 어렵다.",
+   "bytes": 50540,
+   "duration": 6.23
+  },
+  {
+   "file": "opp_58.mp3",
+   "kind": "opposite",
+   "text": "easy. 쉽다. 그림은 쉽다.",
+   "bytes": 49388,
+   "duration": 6.09
+  },
+  {
+   "file": "opp_59.mp3",
+   "kind": "opposite",
+   "text": "happy. 기쁘다. 선물을 받아 기쁘다.",
+   "bytes": 56492,
+   "duration": 6.98
+  },
+  {
+   "file": "opp_60.mp3",
+   "kind": "opposite",
+   "text": "sad. 슬프다. 친구와 헤어져 슬프다.",
+   "bytes": 56684,
+   "duration": 7.0
+  },
+  {
+   "file": "prompt_age5.mp3",
+   "kind": "prompt",
+   "text": "5세! 그림과 낱말을 통째로 익혀요.",
+   "bytes": 28512,
+   "duration": 4.75
+  },
+  {
+   "file": "prompt_age6.mp3",
+   "kind": "prompt",
+   "text": "6세! 자음, 모음 소리와 흉내 내는 말을 배워요.",
+   "bytes": 36720,
+   "duration": 6.12
+  },
+  {
+   "file": "prompt_age7.mp3",
+   "kind": "prompt",
+   "text": "7세! 자모 소리와 상태, 반대말까지 배워요.",
+   "bytes": 34128,
+   "duration": 5.69
+  },
+  {
+   "file": "prompt_alpha.mp3",
+   "kind": "prompt",
+   "text": "글자를 누르면 영어 소리가 나요.",
+   "bytes": 18000,
+   "duration": 3.0
+  },
+  {
+   "file": "prompt_balloon.mp3",
+   "kind": "prompt",
+   "text": "같은 낱말 풍선을 모두 터뜨려 보세요.",
+   "bytes": 22176,
+   "duration": 3.7
+  },
+  {
+   "file": "prompt_blank.mp3",
+   "kind": "prompt",
+   "text": "그림을 보고 빈칸에 들어갈 글자를 골라 보세요.",
+   "bytes": 27360,
+   "duration": 4.56
+  },
+  {
+   "file": "prompt_calc.mp3",
+   "kind": "prompt",
+   "text": "그림을 세어 보고 답을 골라 보세요.",
+   "bytes": 10800,
+   "duration": 1.8
+  },
+  {
+   "file": "prompt_compare_big.mp3",
+   "kind": "prompt",
+   "text": "더 큰 수를 눌러 보세요.",
+   "bytes": 16272,
+   "duration": 2.71
+  },
+  {
+   "file": "prompt_compare_small.mp3",
+   "kind": "prompt",
+   "text": "더 작은 수를 눌러 보세요.",
+   "bytes": 17280,
+   "duration": 2.88
+  },
+  {
+   "file": "prompt_correct.mp3",
+   "kind": "prompt",
+   "text": "맞았어요! 참 잘했어요.",
+   "bytes": 24768,
+   "duration": 4.13
+  },
+  {
+   "file": "prompt_count.mp3",
+   "kind": "prompt",
+   "text": "몇 개일까요? 하나씩 짚어 세어 보세요.",
+   "bytes": 10800,
+   "duration": 1.8
+  },
+  {
+   "file": "prompt_jamo_cho.mp3",
+   "kind": "prompt",
+   "text": "첫소리는 무엇일까요?",
+   "bytes": 15552,
+   "duration": 2.59
+  },
+  {
+   "file": "prompt_jamo_jung.mp3",
+   "kind": "prompt",
+   "text": "첫 모음은 무엇일까요?",
+   "bytes": 15984,
+   "duration": 2.66
+  },
+  {
+   "file": "prompt_listen.mp3",
+   "kind": "prompt",
+   "text": "알파벳 소리를 잘 듣고 골라 보세요.",
+   "bytes": 22032,
+   "duration": 3.67
+  },
+  {
+   "file": "prompt_match.mp3",
+   "kind": "prompt",
+   "text": "같은 짝을 찾아 카드를 뒤집어 보세요.",
+   "bytes": 21744,
+   "duration": 3.62
+  },
+  {
+   "file": "prompt_maze.mp3",
+   "kind": "prompt",
+   "text": "토끼가 당근을 찾아가요! 화살표를 누르거나, 길을 따라 손가락으로 쓱 밀어 보세요.",
+   "bytes": 46656,
+   "duration": 7.78
+  },
+  {
+   "file": "prompt_maze_block.mp3",
+   "kind": "prompt",
+   "text": "여기는 벽이에요. 다른 길로 가요.",
+   "bytes": 26640,
+   "duration": 4.44
+  },
+  {
+   "file": "prompt_maze_win.mp3",
+   "kind": "prompt",
+   "text": "도착! 당근을 찾았어요! 짝짝짝!",
+   "bytes": 33264,
+   "duration": 5.54
+  },
+  {
+   "file": "prompt_memory.mp3",
+   "kind": "prompt",
+   "text": "같은 그림 카드를 두 장씩 찾아 뒤집어 보세요.",
+   "bytes": 25200,
+   "duration": 4.2
+  },
+  {
+   "file": "prompt_memory_good.mp3",
+   "kind": "prompt",
+   "text": "같아요! 짝꿍을 찾았어요!",
+   "bytes": 24048,
+   "duration": 4.01
+  },
+  {
+   "file": "prompt_memory_miss.mp3",
+   "kind": "prompt",
+   "text": "아쉬워요, 다시 기억해 봐요!",
+   "bytes": 19728,
+   "duration": 3.29
+  },
+  {
+   "file": "prompt_opp_cards.mp3",
+   "kind": "prompt",
+   "text": "카드를 누르면 영어, 한국어 순서로 읽어 줘요.",
+   "bytes": 26352,
+   "duration": 4.39
+  },
+  {
+   "file": "prompt_opp_quiz.mp3",
+   "kind": "prompt",
+   "text": "반대말은 무엇일까요?",
+   "bytes": 15696,
+   "duration": 2.62
+  },
+  {
+   "file": "prompt_opp_quiz_intro.mp3",
+   "kind": "prompt",
+   "text": "그림과 낱말을 보고 반대말을 골라 보세요.",
+   "bytes": 25344,
+   "duration": 4.22
+  },
+  {
+   "file": "prompt_picture5.mp3",
+   "kind": "prompt",
+   "text": "그림을 보고 알맞은 낱말을 골라 보세요.",
+   "bytes": 22896,
+   "duration": 3.82
+  },
+  {
+   "file": "prompt_random.mp3",
+   "kind": "prompt",
+   "text": "아무거나 놀이를 시작해요! 어떤 놀이가 나올까요?",
+   "bytes": 31392,
+   "duration": 5.23
+  },
+  {
+   "file": "prompt_sketch.mp3",
+   "kind": "prompt",
+   "text": "종이에 마음껏 그려 보세요! 색을 고르고, 스티커 도장도 찍어요.",
+   "bytes": 39600,
+   "duration": 6.6
+  },
+  {
+   "file": "prompt_sokcard.mp3",
+   "kind": "prompt",
+   "text": "속담을 듣고 무슨 뜻인지 이야기해 보세요.",
+   "bytes": 24480,
+   "duration": 4.08
+  },
+  {
+   "file": "prompt_sokquiz.mp3",
+   "kind": "prompt",
+   "text": "뒤에 이어질 말을 골라 보세요.",
+   "bytes": 19008,
+   "duration": 3.17
+  },
+  {
+   "file": "prompt_state.mp3",
+   "kind": "prompt",
+   "text": "반대말을 골라 보세요.",
+   "bytes": 15552,
+   "duration": 2.59
+  },
+  {
+   "file": "prompt_table5.mp3",
+   "kind": "prompt",
+   "text": "그림 낱말을 눌러 소리를 들어 보세요.",
+   "bytes": 20736,
+   "duration": 3.46
+  },
+  {
+   "file": "prompt_table67.mp3",
+   "kind": "prompt",
+   "text": "글자를 누르면 소리를 들어요.",
+   "bytes": 18432,
+   "duration": 3.07
+  },
+  {
+   "file": "prompt_trace.mp3",
+   "kind": "prompt",
+   "text": "손가락으로 천천히 따라 써 보세요.",
+   "bytes": 20592,
+   "duration": 3.43
+  },
+  {
+   "file": "prompt_voice_off.mp3",
+   "kind": "prompt",
+   "text": "음성 읽기를 껐어요.",
+   "bytes": 15840,
+   "duration": 2.64
+  },
+  {
+   "file": "prompt_voice_on.mp3",
+   "kind": "prompt",
+   "text": "음성 읽기를 켰어요.",
+   "bytes": 15696,
+   "duration": 2.62
+  },
+  {
+   "file": "prompt_win_first.mp3",
+   "kind": "prompt",
+   "text": "짝짝짝! 잘했어요. 새 스티커를 받았어요.",
+   "bytes": 37728,
+   "duration": 6.29
+  },
+  {
+   "file": "prompt_win_more.mp3",
+   "kind": "prompt",
+   "text": "또 해냈어요! 별을 하나 더 모았어요.",
+   "bytes": 28224,
+   "duration": 4.7
+  },
+  {
+   "file": "prompt_wrong.mp3",
+   "kind": "prompt",
+   "text": "괜찮아요, 힌트를 볼까요?",
+   "bytes": 19728,
+   "duration": 3.29
+  },
+  {
+   "file": "w5_01.mp3",
+   "kind": "word5",
+   "text": "눈. 깜빡깜빡! 눈으로 세상을 봐요.",
+   "bytes": 28656,
+   "duration": 4.78
+  },
+  {
+   "file": "w5_02.mp3",
+   "kind": "word5",
+   "text": "코. 킁킁! 냄새를 맡는 곳이에요.",
+   "bytes": 27792,
+   "duration": 4.63
+  },
+  {
+   "file": "w5_03.mp3",
+   "kind": "word5",
+   "text": "입. 냠냠! 맛있는 걸 먹는 곳이에요.",
+   "bytes": 28224,
+   "duration": 4.7
+  },
+  {
+   "file": "w5_04.mp3",
+   "kind": "word5",
+   "text": "빵. 폭신폭신, 오븐에서 갓 나온 빵!",
+   "bytes": 26640,
+   "duration": 4.44
+  },
+  {
+   "file": "w5_05.mp3",
+   "kind": "word5",
+   "text": "공. 데굴데굴! 동그랗게 굴러가요.",
+   "bytes": 29232,
+   "duration": 4.87
+  },
+  {
+   "file": "w5_06.mp3",
+   "kind": "word5",
+   "text": "개. 멍멍! 사람을 좋아해요.",
+   "bytes": 27504,
+   "duration": 4.58
+  },
+  {
+   "file": "w5_07.mp3",
+   "kind": "word5",
+   "text": "귀. 쫑긋쫑긋! 소리를 듣는 곳이에요.",
+   "bytes": 27648,
+   "duration": 4.61
+  },
+  {
+   "file": "w5_08.mp3",
+   "kind": "word5",
+   "text": "발. 쿵쿵! 걸어 다니는 발이에요.",
+   "bytes": 27936,
+   "duration": 4.66
+  },
+  {
+   "file": "w5_09.mp3",
+   "kind": "word5",
+   "text": "새. 짹짹! 하늘을 날아요.",
+   "bytes": 24192,
+   "duration": 4.03
+  },
+  {
+   "file": "w5_10.mp3",
+   "kind": "word5",
+   "text": "병. 꿀꺽꿀꺽! 물을 담아 마셔요.",
+   "bytes": 28224,
+   "duration": 4.7
+  },
+  {
+   "file": "w5_11.mp3",
+   "kind": "word5",
+   "text": "집. 우리가 사는 따뜻한 곳이에요.",
+   "bytes": 22032,
+   "duration": 3.67
+  },
+  {
+   "file": "w5_12.mp3",
+   "kind": "word5",
+   "text": "약. 아플 때 먹으면 금방 나아요.",
+   "bytes": 21456,
+   "duration": 3.58
+  },
+  {
+   "file": "w5_13.mp3",
+   "kind": "word5",
+   "text": "문. 끼익— 열고 닫는 문이에요.",
+   "bytes": 19728,
+   "duration": 3.29
+  },
+  {
+   "file": "w5_14.mp3",
+   "kind": "word5",
+   "text": "꽃. 냄새가 솔솔! 예쁘게 피었어요.",
+   "bytes": 30384,
+   "duration": 5.06
+  },
+  {
+   "file": "w5_15.mp3",
+   "kind": "word5",
+   "text": "옷. 입으면 따뜻해져요.",
+   "bytes": 17136,
+   "duration": 2.86
+  },
+  {
+   "file": "w5_16.mp3",
+   "kind": "word5",
+   "text": "떡. 쫄깃쫄깃! 찰지고 맛있어요.",
+   "bytes": 28224,
+   "duration": 4.7
+  },
+  {
+   "file": "w5_17.mp3",
+   "kind": "word5",
+   "text": "손. 만져 보고 잡는 손이에요.",
+   "bytes": 19152,
+   "duration": 3.19
+  },
+  {
+   "file": "w5_18.mp3",
+   "kind": "word5",
+   "text": "방. 우리 집 안의 편안한 방이에요.",
+   "bytes": 21024,
+   "duration": 3.5
+  },
+  {
+   "file": "w5_19.mp3",
+   "kind": "word5",
+   "text": "물. 벌컥벌컥! 시원하게 마셔요.",
+   "bytes": 28368,
+   "duration": 4.73
+  },
+  {
+   "file": "w5_20.mp3",
+   "kind": "word5",
+   "text": "불. 후~ 불어야 할 만큼 뜨거워요!",
+   "bytes": 20160,
+   "duration": 3.36
+  },
+  {
+   "file": "w5_21.mp3",
+   "kind": "word5",
+   "text": "비. 주룩주룩! 하늘에서 내려요.",
+   "bytes": 26352,
+   "duration": 4.39
+  },
+  {
+   "file": "w5_22.mp3",
+   "kind": "word5",
+   "text": "책. 한 장 한 장 넘기며 이야기를 읽어요.",
+   "bytes": 23616,
+   "duration": 3.94
+  },
+  {
+   "file": "w5_23.mp3",
+   "kind": "word5",
+   "text": "별. 반짝반짝! 밤하늘에 빛나요.",
+   "bytes": 29520,
+   "duration": 4.92
+  },
+  {
+   "file": "w5_24.mp3",
+   "kind": "word5",
+   "text": "해. 쨍쨍! 아침을 밝혀 주는 해님이에요.",
+   "bytes": 29808,
+   "duration": 4.97
+  },
+  {
+   "file": "w5_25.mp3",
+   "kind": "word5",
+   "text": "달. 밤하늘에 몽글몽글 떠 있어요.",
+   "bytes": 21456,
+   "duration": 3.58
+  },
+  {
+   "file": "w5_26.mp3",
+   "kind": "word5",
+   "text": "산. 높이 솟은 산, 올라가면 시원해요.",
+   "bytes": 25632,
+   "duration": 4.27
+  },
+  {
+   "file": "w5_27.mp3",
+   "kind": "word5",
+   "text": "밥. 따뜻한 밥 한 공기, 냠냠!",
+   "bytes": 23040,
+   "duration": 3.84
+  },
+  {
+   "file": "w5_28.mp3",
+   "kind": "word5",
+   "text": "사과. 아삭아삭, 새콤달콤해요!",
+   "bytes": 28512,
+   "duration": 4.75
+  },
+  {
+   "file": "w5_29.mp3",
+   "kind": "word5",
+   "text": "바나나. 노오란 바나나, 껍질을 쏙 벗겨요!",
+   "bytes": 32832,
+   "duration": 5.47
+  },
+  {
+   "file": "w5_30.mp3",
+   "kind": "word5",
+   "text": "우유. 꿀꺽꿀꺽! 하얗고 고소해요.",
+   "bytes": 34128,
+   "duration": 5.69
+  },
+  {
+   "file": "w5_31.mp3",
+   "kind": "word5",
+   "text": "자동차. 부릉부릉! 도로를 달려요.",
+   "bytes": 33984,
+   "duration": 5.66
+  },
+  {
+   "file": "w5_32.mp3",
+   "kind": "word5",
+   "text": "고양이. 야옹야옹! 살금살금 걸어요.",
+   "bytes": 32256,
+   "duration": 5.38
+  },
+  {
+   "file": "w5_33.mp3",
+   "kind": "word5",
+   "text": "강아지. 멍멍! 꼬리를 살랑살랑 흔들어요.",
+   "bytes": 38016,
+   "duration": 6.34
+  },
+  {
+   "file": "w5_34.mp3",
+   "kind": "word5",
+   "text": "나비. 팔랑팔랑! 꽃 사이를 날아요.",
+   "bytes": 34416,
+   "duration": 5.74
+  },
+  {
+   "file": "w5_35.mp3",
+   "kind": "word5",
+   "text": "토끼. 깡총깡총! 당근을 좋아해요.",
+   "bytes": 34848,
+   "duration": 5.81
+  },
+  {
+   "file": "w5_36.mp3",
+   "kind": "word5",
+   "text": "사자. 어흥! 갈기가 멋진 동물이에요.",
+   "bytes": 36432,
+   "duration": 6.07
+  },
+  {
+   "file": "w5_37.mp3",
+   "kind": "word5",
+   "text": "기차. 칙칙폭폭! 긴 길을 달려요.",
+   "bytes": 34560,
+   "duration": 5.76
+  },
+  {
+   "file": "w5_38.mp3",
+   "kind": "word5",
+   "text": "물고기. 헤엄헤엄! 물속에서 살아요.",
+   "bytes": 36000,
+   "duration": 6.0
+  },
+  {
+   "file": "w5_39.mp3",
+   "kind": "word5",
+   "text": "구름. 둥실둥실! 하늘에 떠 있어요.",
+   "bytes": 35712,
+   "duration": 5.95
+  },
+  {
+   "file": "w5_40.mp3",
+   "kind": "word5",
+   "text": "우산. 주룩주룩 비가 올 때 펴요.",
+   "bytes": 26928,
+   "duration": 4.49
+  },
+  {
+   "file": "w5_41.mp3",
+   "kind": "word5",
+   "text": "딸기. 빨갛고 달콤해요!",
+   "bytes": 23904,
+   "duration": 3.98
+  },
+  {
+   "file": "w5_42.mp3",
+   "kind": "word5",
+   "text": "나무. 쑥쑥! 잎이 무성하게 자라요.",
+   "bytes": 33984,
+   "duration": 5.66
+  },
+  {
+   "file": "w5_43.mp3",
+   "kind": "word5",
+   "text": "포도. 알알이 반짝반짝, 달콤해요.",
+   "bytes": 30240,
+   "duration": 5.04
+  },
+  {
+   "file": "w5_44.mp3",
+   "kind": "word5",
+   "text": "코끼리. 코가 길쭉하고 아주 커요.",
+   "bytes": 28080,
+   "duration": 4.68
+  },
+  {
+   "file": "w5_45.mp3",
+   "kind": "word5",
+   "text": "기린. 목이 아주 길어요!",
+   "bytes": 22896,
+   "duration": 3.82
+  },
+  {
+   "file": "w5_46.mp3",
+   "kind": "word5",
+   "text": "버스. 사람들을 태우고 부릉부릉!",
+   "bytes": 28224,
+   "duration": 4.7
+  },
+  {
+   "file": "w5_47.mp3",
+   "kind": "word5",
+   "text": "바다. 출렁출렁! 넓고 시원해요.",
+   "bytes": 36144,
+   "duration": 6.02
+  },
+  {
+   "file": "w5_48.mp3",
+   "kind": "word5",
+   "text": "무지개. 알록달록! 비 온 뒤 하늘에 떠요.",
+   "bytes": 35424,
+   "duration": 5.9
+  },
+  {
+   "file": "w5_49.mp3",
+   "kind": "word5",
+   "text": "수박. 시원하고 달콤한 여름 과일이에요.",
+   "bytes": 29952,
+   "duration": 4.99
+  },
+  {
+   "file": "w5_50.mp3",
+   "kind": "word5",
+   "text": "병아리. 삐약삐약! 노란 병아리예요.",
+   "bytes": 34272,
+   "duration": 5.71
+  },
+  {
+   "file": "w5_51.mp3",
+   "kind": "word5",
+   "text": "자전거. 씽씽! 페달을 밟아 달려요.",
+   "bytes": 35280,
+   "duration": 5.88
+  },
+  {
+   "file": "w5_52.mp3",
+   "kind": "word5",
+   "text": "사탕. 달콤달콤! 알록달록 사탕이에요.",
+   "bytes": 38448,
+   "duration": 6.41
+  },
+  {
+   "file": "w5_53.mp3",
+   "kind": "word5",
+   "text": "풍선. 둥실둥실! 바람을 맞으면 떠요.",
+   "bytes": 38016,
+   "duration": 6.34
+  },
+  {
+   "file": "w5_54.mp3",
+   "kind": "word5",
+   "text": "시계. 째깍째깍! 시간을 알려 줘요.",
+   "bytes": 33984,
+   "duration": 5.66
+  },
+  {
+   "file": "w5_55.mp3",
+   "kind": "word5",
+   "text": "모자. 머리에 쓱! 햇볕을 가려 줘요.",
+   "bytes": 33120,
+   "duration": 5.52
+  },
+  {
+   "file": "w5_56.mp3",
+   "kind": "word5",
+   "text": "신발. 발에 쏙! 걸을 때 신어요.",
+   "bytes": 32976,
+   "duration": 5.5
+  },
+  {
+   "file": "w5_57.mp3",
+   "kind": "word5",
+   "text": "거북이. 느릿느릿! 등껍질이 단단해요.",
+   "bytes": 29664,
+   "duration": 4.94
+  },
+  {
+   "file": "w5_58.mp3",
+   "kind": "word5",
+   "text": "여우. 살금살금! 꼬리가 복슬복슬해요.",
+   "bytes": 37152,
+   "duration": 6.19
+  },
+  {
+   "file": "w5_59.mp3",
+   "kind": "word5",
+   "text": "소. 음매— 우유를 주는 동물이에요.",
+   "bytes": 21024,
+   "duration": 3.5
+  },
+  {
+   "file": "w67_s01.mp3",
+   "kind": "word67_sound",
+   "text": "멍멍. 개가 멍멍 짖어요!",
+   "bytes": 23760,
+   "duration": 3.96
+  },
+  {
+   "file": "w67_s02.mp3",
+   "kind": "word67_sound",
+   "text": "야옹. 고양이가 야옹 울어요!",
+   "bytes": 25776,
+   "duration": 4.3
+  },
+  {
+   "file": "w67_s03.mp3",
+   "kind": "word67_sound",
+   "text": "꿀꺽. 물을 꿀꺽꿀꺽 마셔요!",
+   "bytes": 25344,
+   "duration": 4.22
+  },
+  {
+   "file": "w67_s04.mp3",
+   "kind": "word67_sound",
+   "text": "냠냠. 과자를 냠냠 맛있게 먹어요!",
+   "bytes": 27072,
+   "duration": 4.51
+  },
+  {
+   "file": "w67_s05.mp3",
+   "kind": "word67_sound",
+   "text": "짹짹. 새가 짹짹 노래해요!",
+   "bytes": 23472,
+   "duration": 3.91
+  },
+  {
+   "file": "w67_s06.mp3",
+   "kind": "word67_sound",
+   "text": "삐약삐약. 병아리가 삐약삐약 울어요!",
+   "bytes": 27072,
+   "duration": 4.51
+  },
+  {
+   "file": "w67_s07.mp3",
+   "kind": "word67_sound",
+   "text": "깡총깡총. 토끼가 깡총깡총 뛰어요!",
+   "bytes": 30528,
+   "duration": 5.09
+  },
+  {
+   "file": "w67_s08.mp3",
+   "kind": "word67_sound",
+   "text": "데굴데굴. 공이 데굴데굴 굴러가요!",
+   "bytes": 28368,
+   "duration": 4.73
+  },
+  {
+   "file": "w67_s09.mp3",
+   "kind": "word67_sound",
+   "text": "반짝반짝. 별이 반짝반짝 빛나요!",
+   "bytes": 28512,
+   "duration": 4.75
+  },
+  {
+   "file": "w67_s10.mp3",
+   "kind": "word67_sound",
+   "text": "팔랑팔랑. 나비가 팔랑팔랑 날아요!",
+   "bytes": 28656,
+   "duration": 4.78
+  },
+  {
+   "file": "w67_s11.mp3",
+   "kind": "word67_sound",
+   "text": "둥실둥실. 풍선이 둥실둥실 떠요!",
+   "bytes": 30096,
+   "duration": 5.02
+  },
+  {
+   "file": "w67_s12.mp3",
+   "kind": "word67_sound",
+   "text": "칙칙폭폭. 기차가 칙칙폭폭 달려요!",
+   "bytes": 29520,
+   "duration": 4.92
+  },
+  {
+   "file": "w67_s13.mp3",
+   "kind": "word67_sound",
+   "text": "부릉부릉. 자동차가 부릉부릉 달려요!",
+   "bytes": 29376,
+   "duration": 4.9
+  },
+  {
+   "file": "w67_s14.mp3",
+   "kind": "word67_sound",
+   "text": "출렁출렁. 바다가 출렁출렁 흔들려요!",
+   "bytes": 30384,
+   "duration": 5.06
+  },
+  {
+   "file": "w67_s15.mp3",
+   "kind": "word67_sound",
+   "text": "주룩주룩. 비가 주룩주룩 내려요!",
+   "bytes": 26784,
+   "duration": 4.46
+  },
+  {
+   "file": "w67_s16.mp3",
+   "kind": "word67_sound",
+   "text": "살금살금. 고양이가 살금살금 걸어요!",
+   "bytes": 30384,
+   "duration": 5.06
+  },
+  {
+   "file": "w67_s17.mp3",
+   "kind": "word67_sound",
+   "text": "쫑긋쫑긋. 토끼 귀가 쫑긋쫑긋 서요!",
+   "bytes": 28080,
+   "duration": 4.68
+  },
+  {
+   "file": "w67_s18.mp3",
+   "kind": "word67_sound",
+   "text": "빙글빙글. 팽이가 빙글빙글 돌아요!",
+   "bytes": 28512,
+   "duration": 4.75
+  },
+  {
+   "file": "w67_s19.mp3",
+   "kind": "word67_sound",
+   "text": "아삭아삭. 사과를 아삭아삭 먹어요!",
+   "bytes": 27360,
+   "duration": 4.56
+  },
+  {
+   "file": "w67_s20.mp3",
+   "kind": "word67_sound",
+   "text": "쫄깃쫄깃. 떡이 쫄깃쫄깃해요!",
+   "bytes": 25920,
+   "duration": 4.32
+  },
+  {
+   "file": "w67_t01.mp3",
+   "kind": "word67_state",
+   "text": "뜨거워요. 후~ 불어야 할 만큼 뜨거워요!",
+   "bytes": 27648,
+   "duration": 4.61
+  },
+  {
+   "file": "w67_t02.mp3",
+   "kind": "word67_state",
+   "text": "차가워요. 꽁꽁! 손이 시릴 만큼 차가워요!",
+   "bytes": 36864,
+   "duration": 6.14
+  },
+  {
+   "file": "w67_t03.mp3",
+   "kind": "word67_state",
+   "text": "커요. 코끼리처럼 아주 커요!",
+   "bytes": 24336,
+   "duration": 4.06
+  },
+  {
+   "file": "w67_t04.mp3",
+   "kind": "word67_state",
+   "text": "작아요. 개미처럼 아주 작아요!",
+   "bytes": 25632,
+   "duration": 4.27
+  },
+  {
+   "file": "w67_t05.mp3",
+   "kind": "word67_state",
+   "text": "높아요. 산처럼 높이 솟았어요!",
+   "bytes": 26064,
+   "duration": 4.34
+  },
+  {
+   "file": "w67_t06.mp3",
+   "kind": "word67_state",
+   "text": "낮아요. 풀처럼 낮게 있어요!",
+   "bytes": 24480,
+   "duration": 4.08
+  },
+  {
+   "file": "w67_t07.mp3",
+   "kind": "word67_state",
+   "text": "많아요. 가득가득 많아요!",
+   "bytes": 23904,
+   "duration": 3.98
+  },
+  {
+   "file": "w67_t08.mp3",
+   "kind": "word67_state",
+   "text": "적어요. 한 개뿐이라 적어요!",
+   "bytes": 24336,
+   "duration": 4.06
+  },
+  {
+   "file": "w67_t09.mp3",
+   "kind": "word67_state",
+   "text": "빨라요. 바람처럼 빨라요!",
+   "bytes": 24336,
+   "duration": 4.06
+  },
+  {
+   "file": "w67_t10.mp3",
+   "kind": "word67_state",
+   "text": "느려요. 천천히 느릿느릿!",
+   "bytes": 22464,
+   "duration": 3.74
+  },
+  {
+   "file": "w67_t11.mp3",
+   "kind": "word67_state",
+   "text": "밝아요. 환하게 밝아요!",
+   "bytes": 22896,
+   "duration": 3.82
+  },
+  {
+   "file": "w67_t12.mp3",
+   "kind": "word67_state",
+   "text": "어두워요. 깜깜하고 어두워요!",
+   "bytes": 24912,
+   "duration": 4.15
+  },
+  {
+   "file": "w67_t13.mp3",
+   "kind": "word67_state",
+   "text": "무거워요. 돌처럼 무거워요!",
+   "bytes": 23904,
+   "duration": 3.98
+  },
+  {
+   "file": "w67_t14.mp3",
+   "kind": "word67_state",
+   "text": "가벼워요. 깃털처럼 가벼워요!",
+   "bytes": 25920,
+   "duration": 4.32
+  },
+  {
+   "file": "w67_t15.mp3",
+   "kind": "word67_state",
+   "text": "길어요. 길쭉길쭉 길어요!",
+   "bytes": 24768,
+   "duration": 4.13
+  },
+  {
+   "file": "w67_t16.mp3",
+   "kind": "word67_state",
+   "text": "짧아요. 짤막짤막 짧아요!",
+   "bytes": 24480,
+   "duration": 4.08
+  },
+  {
+   "file": "w67_t17.mp3",
+   "kind": "word67_state",
+   "text": "맛있어요. 냠냠 맛있어요!",
+   "bytes": 24336,
+   "duration": 4.06
+  },
+  {
+   "file": "w67_t18.mp3",
+   "kind": "word67_state",
+   "text": "맛없어요. 으응, 맛없어요!",
+   "bytes": 27648,
+   "duration": 4.61
+  },
+  {
+   "file": "w67_t19.mp3",
+   "kind": "word67_state",
+   "text": "기뻐요. 너무 기뻐요!",
+   "bytes": 23040,
+   "duration": 3.84
+  },
+  {
+   "file": "w67_t20.mp3",
+   "kind": "word67_state",
+   "text": "슬퍼요. 눈물이 나요, 슬퍼요!",
+   "bytes": 28080,
+   "duration": 4.68
+  },
+  {
+   "file": "w67_t21.mp3",
+   "kind": "word67_state",
+   "text": "재미있어요. 하하호호 재미있어요!",
+   "bytes": 26352,
+   "duration": 4.39
+  },
+  {
+   "file": "w67_t22.mp3",
+   "kind": "word67_state",
+   "text": "지루해요. 하아암, 지루해요!",
+   "bytes": 26496,
+   "duration": 4.42
+  },
+  {
+   "file": "w67_t23.mp3",
+   "kind": "word67_state",
+   "text": "시끄러워요. 쾅쾅 시끄러워요!",
+   "bytes": 24624,
+   "duration": 4.1
+  },
+  {
+   "file": "w67_t24.mp3",
+   "kind": "word67_state",
+   "text": "조용해요. 쉿! 조용해요!",
+   "bytes": 29376,
+   "duration": 4.9
+  }
+ ]
+}
