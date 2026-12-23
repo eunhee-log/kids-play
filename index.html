@@ -756,6 +756,9 @@ body.in-game .stage{padding:14px 14px}
 }
 .syl-table tbody tr:nth-child(even) .syl-cell{background:linear-gradient(180deg,#fffdfe,#f6eaff)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.site-foot{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 12px;margin-top:24px;padding-top:14px;border-top:1px solid var(--line);font-size:11.5px;font-weight:800;color:var(--muted);text-align:center;letter-spacing:-.01em}
+.site-foot a{color:var(--muted);text-decoration:underline;text-underline-offset:2px}
+body.in-game .site-foot{display:none}
 
 </style>
 </head>
@@ -795,6 +798,12 @@ body.in-game .stage{padding:14px 14px}
   </nav>
 
   <main id="app" aria-live="polite"></main>
+
+  <footer class="site-foot" aria-label="만든 곳">
+    <span>만든 곳: 은희로그</span>
+    <a href="https://www.instagram.com/eunhee_log/" target="_blank" rel="noopener">Instagram @eunhee_log</a>
+    <a href="https://litt.ly/eunhee_log" target="_blank" rel="noopener">모아보기 litt.ly/eunhee_log</a>
+  </footer>
 </div>
 <div id="overlay"></div>
 <div id="fx"></div>
