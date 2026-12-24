@@ -38,7 +38,7 @@ body{
   transition:background-color .3s;
 }
 /* ===== theme variables ===== */
-body, body[data-theme="sanrio"]{
+body, body[data-theme="ribbon"]{
   --ink:#4a3b52; --muted:#a48fb4; --muted2:#bdaacb; --paper:#fdf8ff;
   --bg-a:#ffe1f1; --bg-b:#e2ecff; --bg-c:#eae0ff;
   --accent:#ff8cbc; --accent-strong:#ff6aa8; --accent-sh:#e85693;
@@ -56,7 +56,7 @@ body, body[data-theme="sanrio"]{
   --tab-p:linear-gradient(180deg,#d9b8ff,#a97cf5); --tab-p-s:#8f5fe0;
   --tile-shadow:rgba(150,120,180,.13);
 }
-body[data-theme="tiiniping"]{
+body[data-theme="heart"]{
   --ink:#43285e; --muted:#9b7bbd; --muted2:#b79ad4; --paper:#fbf3ff;
   --bg-a:#ffc4f1; --bg-b:#d9c2ff; --bg-c:#ffe6a8;
   --accent:#d95cff; --accent-strong:#bb3ae8; --accent-sh:#9227ba;
@@ -74,7 +74,7 @@ body[data-theme="tiiniping"]{
   --tab-p:linear-gradient(180deg,#ff9ee0,#e26cf0); --tab-p-s:#b742c9;
   --tile-shadow:rgba(140,90,190,.16);
 }
-body[data-theme="pokemon"]{
+body[data-theme="bolt"]{
   --ink:#2f3a4f; --muted:#7c8ca6; --muted2:#9aa9c0; --paper:#f4fbff;
   --bg-a:#bfe8ff; --bg-b:#fff0ad; --bg-c:#ffd9c7;
   --accent:#ff9a3d; --accent-strong:#ff7a1f; --accent-sh:#cf5a0a;
@@ -762,7 +762,7 @@ body.in-game .site-foot{display:none}
 
 </style>
 </head>
-<body data-theme="sanrio">
+<body data-theme="ribbon">
 <div class="shell">
   <header class="topbar">
     <div class="brand">
@@ -783,9 +783,9 @@ body.in-game .site-foot{display:none}
       <button class="age-btn" data-age="7" aria-pressed="false"><b>7세</b><i>자모·상태어</i></button>
     </div>
     <div class="theme-switch" id="themeSwitch" role="group" aria-label="테마 선택">
-      <button class="theme-btn on" data-theme="sanrio" aria-pressed="true">🌸 산리오풍</button>
-      <button class="theme-btn" data-theme="tiiniping" aria-pressed="false">💜 티니핑풍</button>
-      <button class="theme-btn" data-theme="pokemon" aria-pressed="false">⚡ 포켓몬풍</button>
+      <button class="theme-btn on" data-theme="ribbon" aria-pressed="true">🎀 분홍 리본</button>
+      <button class="theme-btn" data-theme="heart" aria-pressed="false">💜 보라 하트</button>
+      <button class="theme-btn" data-theme="bolt" aria-pressed="false">⚡ 노란 번개</button>
     </div>
   </div>
 
@@ -963,22 +963,22 @@ const TIPS = {
 };
 
 const THEME_META = {
-  sanrio:    {name:'산리오풍', deco:'🎀'},
-  tiiniping: {name:'티니핑풍', deco:'✨'},
-  pokemon:   {name:'포켓몬풍', deco:'⚡'}
+  ribbon: {name:'분홍 리본', deco:'🎀'},
+  heart:  {name:'보라 하트', deco:'✨'},
+  bolt:   {name:'노란 번개', deco:'⚡'}
 };
 const THEME_PALETTES = {
-  sanrio: [
+  ribbon: [
     {t:'#ffe6f1', b1:'#ffdcec', b2:'#ffb9d6'}, {t:'#ece4ff', b1:'#e4d9ff', b2:'#c4a9ff'},
     {t:'#e2efff', b1:'#d8e9ff', b2:'#b2d4ff'}, {t:'#e0faf0', b1:'#d2f6e8', b2:'#a7ecd3'},
     {t:'#fff3d6', b1:'#ffedc4', b2:'#ffdd96'}
   ],
-  tiiniping: [
+  heart: [
     {t:'#ffe0fb', b1:'#ffd0f7', b2:'#ff9fe9'}, {t:'#ece0ff', b1:'#e2d0ff', b2:'#b995ff'},
     {t:'#ffe3f1', b1:'#ffd4ea', b2:'#ffa8d2'}, {t:'#e4dcff', b1:'#d6c8ff', b2:'#a98bff'},
     {t:'#fff0d1', b1:'#ffe8b8', b2:'#ffd077'}
   ],
-  pokemon: [
+  bolt: [
     {t:'#fff4c2', b1:'#ffec9e', b2:'#ffd54a'}, {t:'#dff1ff', b1:'#cde8ff', b2:'#8ec6ff'},
     {t:'#ffe1d6', b1:'#ffd0bf', b2:'#ff9e7a'}, {t:'#e2f7d9', b1:'#d0f2c2', b2:'#9be07a'},
     {t:'#e8e4ff', b1:'#dcd5ff', b2:'#b4a4ff'}
@@ -989,7 +989,7 @@ const THEME_PALETTES = {
 const STORE_KEY = 'urijib_nolibang_v1';
 let state = {
   subject: 'hangul', view: 'home', game: null, mode: 'free', randomCount: 0, lastRandom: null,
-  stickers: [], stars: 0, sound: true, voice: true, age: 5, theme: 'sanrio'
+  stickers: [], stars: 0, sound: true, voice: true, age: 5, theme: 'ribbon'
 };
 try {
   const saved = JSON.parse(localStorage.getItem(STORE_KEY) || '{}');
@@ -999,7 +999,7 @@ try {
     state.sound = saved.sound !== false;
     state.voice = saved.voice !== false;
     state.age = [5, 6, 7].includes(Number(saved.age)) ? Number(saved.age) : 5;
-    state.theme = ['sanrio', 'tiiniping', 'pokemon'].includes(saved.theme) ? saved.theme : 'sanrio';
+    state.theme = ['ribbon', 'heart', 'bolt'].includes(saved.theme) ? saved.theme : 'ribbon';
   }
 } catch (e) {}
 
@@ -1264,7 +1264,7 @@ function renderHome() {
   const s = SUBJECTS[state.subject];
   const ids = GAME_IDS.filter(id => GAMES[id].subject === state.subject);
   const info = AGE_INFO[state.age];
-  const pal = THEME_PALETTES[state.theme] || THEME_PALETTES.sanrio;
+  const pal = THEME_PALETTES[state.theme] || THEME_PALETTES.ribbon;
   app.innerHTML = `
     <section class="hero">
       <div>
@@ -1379,7 +1379,7 @@ function applyTheme() {
   const meta = THEME_META[state.theme];
   const deco = $('#themeDeco'); if (deco) deco.textContent = meta.deco;
   const tc = document.querySelector('meta[name="theme-color"]');
-  if (tc) tc.setAttribute('content', state.theme === 'tiiniping' ? '#f3e4ff' : state.theme === 'pokemon' ? '#e8f6ff' : '#ffeef7');
+  if (tc) tc.setAttribute('content', state.theme === 'heart' ? '#f3e4ff' : state.theme === 'bolt' ? '#e8f6ff' : '#ffeef7');
   $$('#themeSwitch .theme-btn').forEach(b => {
     const on = b.dataset.theme === state.theme;
     b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
